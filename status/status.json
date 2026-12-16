@@ -1,0 +1,75 @@
+{
+  "updated_at": "2026-12-16T17:17:41+09:00",
+  "badges": {
+    "judgment_pending": 20,
+    "judgment_notices": 9,
+    "sweepstakes_queue": 92,
+    "sweepstakes_entered": 83,
+    "adoption_unread": 12
+  },
+  "tasks": [
+    {
+      "id": "morning_radio",
+      "label": "朝ラジオ",
+      "time": "05:00",
+      "status": "done",
+      "last_run": "2026-12-16T04:55:36+09:00"
+    },
+    {
+      "id": "morning_briefing",
+      "label": "朝ブリーフィング",
+      "time": "07:22",
+      "status": "done",
+      "last_run": "2026-12-16T07:22:48+09:00"
+    },
+    {
+      "id": "adoption_collect",
+      "label": "採用窓口収集",
+      "time": "07:00",
+      "status": "done",
+      "last_run": "2026-12-16T06:58:37+09:00"
+    },
+    {
+      "id": "poikatsu",
+      "label": "ポイ活",
+      "time": "07:52",
+      "status": "done",
+      "last_run": "2026-12-16T07:52:25+09:00"
+    },
+    {
+      "id": "price_watch",
+      "label": "価格ウォッチ",
+      "time": "08:22",
+      "status": "done",
+      "last_run": "2026-12-16T08:22:01+09:00"
+    },
+    {
+      "id": "sweepstakes_collect",
+      "label": "懸賞収集",
+      "time": "08:25",
+      "status": "done",
+      "last_run": "2026-12-16T08:25:23+09:00"
+    },
+    {
+      "id": "noon_check",
+      "label": "昼の確認",
+      "time": "12:20",
+      "status": "done",
+      "last_run": "2026-12-16T12:31:41+09:00"
+    },
+    {
+      "id": "oyasumi_radio",
+      "label": "おやすみらじお",
+      "time": "19:00",
+      "status": "waiting",
+      "last_run": "2026-12-15T18:58:01+09:00"
+    },
+    {
+      "id": "sbi_watch",
+      "label": "SBIウォッチ",
+      "time": "19:22",
+      "status": "waiting",
+      "last_run": "2026-12-15T19:22:48+09:00"
+    }
+  ]
+}
