@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T11:40:44+09:00",
+  "updated_at": "2026-12-17T15:40:57+09:00",
   "badges": {
     "judgment_pending": 24,
     "judgment_notices": 15,
@@ -14,7 +14,7 @@
     {"id": "poikatsu", "label": "ポイ活", "time": "07:52", "status": "done", "last_run": "2026-12-17T07:52:00+09:00"},
     {"id": "price_watch", "label": "価格ウォッチ", "time": "08:22", "status": "done", "last_run": "2026-12-17T08:22:00+09:00"},
     {"id": "sweepstakes_collect", "label": "懸賞収集", "time": "08:25", "status": "done", "last_run": "2026-12-17T08:25:23+09:00"},
-    {"id": "noon_check", "label": "昼の確認", "time": "12:20", "status": "waiting", "last_run": "2026-12-16T12:31:41+09:00"},
+    {"id": "noon_check", "label": "昼の確認", "time": "12:20", "status": "done", "last_run": "2026-12-17T12:31:41+09:00"},
     {"id": "oyasumi_radio", "label": "おやすみらじお", "time": "19:00", "status": "waiting", "last_run": "2026-12-16T19:00:00+09:00"},
     {"id": "sbi_watch", "label": "SBIウォッチ", "time": "19:22", "status": "waiting", "last_run": "2026-12-16T19:22:00+09:00"}
   ]
