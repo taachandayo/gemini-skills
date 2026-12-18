@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-18T11:40:48+09:00",
+  "updated_at": "2026-12-18T15:41:48+09:00",
   "badges": {
     "judgment_pending": 23,
     "judgment_notices": 15,
-    "sweepstakes_queue": 74,
-    "sweepstakes_entered": 101,
+    "sweepstakes_queue": 72,
+    "sweepstakes_entered": 103,
     "adoption_unread": 22
   },
   "tasks": [
@@ -54,8 +54,8 @@
       "id": "noon_check",
       "label": "昼の確認",
       "time": "12:20",
-      "status": "waiting",
-      "last_run": "2026-12-17T12:31:41+09:00"
+      "status": "done",
+      "last_run": "2026-12-18T12:31:41+09:00"
     },
     {
       "id": "oyasumi_radio",
