@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-18T19:42:50+09:00",
+  "updated_at": "2026-12-19T07:42:23+09:00",
   "badges": {
-    "judgment_pending": 23,
-    "judgment_notices": 15,
+    "judgment_pending": 24,
+    "judgment_notices": 17,
     "sweepstakes_queue": 59,
     "sweepstakes_entered": 115,
-    "adoption_unread": 22
+    "adoption_unread": 24
   },
   "tasks": [
     {
@@ -13,62 +13,62 @@
       "label": "朝ラジオ",
       "time": "05:00",
       "status": "done",
-      "last_run": "2026-12-18T05:00:00+09:00"
+      "last_run": "2026-12-19T05:00:00+09:00"
     },
     {
       "id": "morning_briefing",
       "label": "朝ブリーフィング",
       "time": "07:22",
       "status": "done",
-      "last_run": "2026-12-18T07:22:00+09:00"
+      "last_run": "2026-12-19T07:22:00+09:00"
     },
     {
       "id": "adoption_collect",
       "label": "採用窓口収集",
       "time": "07:00",
       "status": "done",
-      "last_run": "2026-12-18T07:00:00+09:00"
+      "last_run": "2026-12-19T07:00:00+09:00"
     },
     {
       "id": "poikatsu",
       "label": "ポイ活",
       "time": "07:52",
-      "status": "done",
+      "status": "waiting",
       "last_run": "2026-12-18T07:52:00+09:00"
     },
     {
       "id": "price_watch",
       "label": "価格ウォッチ",
       "time": "08:22",
-      "status": "done",
+      "status": "waiting",
       "last_run": "2026-12-18T08:22:00+09:00"
     },
     {
       "id": "sweepstakes_collect",
       "label": "懸賞収集",
       "time": "08:25",
-      "status": "done",
+      "status": "waiting",
       "last_run": "2026-12-18T08:25:23+09:00"
     },
     {
       "id": "noon_check",
       "label": "昼の確認",
       "time": "12:20",
-      "status": "done",
+      "status": "waiting",
       "last_run": "2026-12-18T12:31:41+09:00"
     },
     {
       "id": "oyasumi_radio",
       "label": "おやすみらじお",
       "time": "19:00",
-      "status": "done",
+      "status": "waiting",
       "last_run": "2026-12-18T19:00:00+09:00"
     },
     {
       "id": "sbi_watch",
       "label": "SBIウォッチ",
       "time": "19:22",
-      "status": "done",
+      "status": "waiting",
       "last_run": "2026-12-18T19:22:00+09:00"
     }
   ]
