@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T11:41:30+09:00",
+  "updated_at": "2026-12-19T15:42:05+09:00",
   "badges": {
     "judgment_pending": 24,
     "judgment_notices": 17,
@@ -54,8 +54,8 @@
       "id": "noon_check",
       "label": "昼の確認",
       "time": "12:20",
-      "status": "waiting",
-      "last_run": "2026-12-18T12:31:41+09:00"
+      "status": "done",
+      "last_run": "2026-12-19T12:31:41+09:00"
     },
     {
       "id": "oyasumi_radio",
