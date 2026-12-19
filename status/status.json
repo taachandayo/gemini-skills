@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T15:42:05+09:00",
+  "updated_at": "2026-12-19T19:41:47+09:00",
   "badges": {
     "judgment_pending": 24,
     "judgment_notices": 17,
@@ -61,15 +61,15 @@
       "id": "oyasumi_radio",
       "label": "おやすみらじお",
       "time": "19:00",
-      "status": "waiting",
-      "last_run": "2026-12-18T19:00:00+09:00"
+      "status": "done",
+      "last_run": "2026-12-19T19:00:00+09:00"
     },
     {
       "id": "sbi_watch",
       "label": "SBIウォッチ",
       "time": "19:22",
-      "status": "waiting",
-      "last_run": "2026-12-18T19:22:00+09:00"
+      "status": "done",
+      "last_run": "2026-12-19T19:22:00+09:00"
     }
   ]
 }
