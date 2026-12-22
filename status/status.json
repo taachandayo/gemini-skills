@@ -1,21 +1,75 @@
 {
-  "updated_at": "2026-12-22T19:40:00+09:00",
+  "updated_at": "2026-12-23T07:41:57+09:00",
   "badges": {
-    "judgment_pending": 24,
-    "judgment_notices": 15,
-    "sweepstakes_queue": 73,
-    "sweepstakes_entered": 149,
-    "adoption_unread": 28
+    "judgment_pending": 21,
+    "judgment_notices": 12,
+    "sweepstakes_queue": 61,
+    "sweepstakes_entered": 161,
+    "adoption_unread": 30
   },
   "tasks": [
-    {"id": "morning_radio", "label": "朝ラジオ", "time": "05:00", "status": "done", "last_run": "2026-12-22T05:00:00+09:00"},
-    {"id": "morning_briefing", "label": "朝ブリーフィング", "time": "07:22", "status": "done", "last_run": "2026-12-22T07:22:00+09:00"},
-    {"id": "adoption_collect", "label": "採用窓口収集", "time": "07:00", "status": "done", "last_run": "2026-12-22T07:00:00+09:00"},
-    {"id": "poikatsu", "label": "ポイ活", "time": "07:52", "status": "done", "last_run": "2026-12-22T07:52:00+09:00"},
-    {"id": "price_watch", "label": "価格ウォッチ", "time": "08:22", "status": "done", "last_run": "2026-12-22T08:22:00+09:00"},
-    {"id": "sweepstakes_collect", "label": "懸賞収集", "time": "08:25", "status": "done", "last_run": "2026-12-22T08:25:23+09:00"},
-    {"id": "noon_check", "label": "昼の確認", "time": "12:20", "status": "waiting", "last_run": "2026-12-19T12:31:41+09:00"},
-    {"id": "oyasumi_radio", "label": "おやすみらじお", "time": "19:00", "status": "done", "last_run": "2026-12-22T19:00:00+09:00"},
-    {"id": "sbi_watch", "label": "SBIウォッチ", "time": "19:22", "status": "done", "last_run": "2026-12-22T19:22:00+09:00"}
+    {
+      "id": "morning_radio",
+      "label": "朝ラジオ",
+      "time": "05:00",
+      "status": "waiting",
+      "last_run": "2026-12-22T05:00:00+09:00"
+    },
+    {
+      "id": "morning_briefing",
+      "label": "朝ブリーフィング",
+      "time": "07:22",
+      "status": "done",
+      "last_run": "2026-12-23T07:22:00+09:00"
+    },
+    {
+      "id": "adoption_collect",
+      "label": "採用窓口収集",
+      "time": "07:00",
+      "status": "done",
+      "last_run": "2026-12-23T07:00:00+09:00"
+    },
+    {
+      "id": "poikatsu",
+      "label": "ポイ活",
+      "time": "07:52",
+      "status": "waiting",
+      "last_run": "2026-12-22T07:52:00+09:00"
+    },
+    {
+      "id": "price_watch",
+      "label": "価格ウォッチ",
+      "time": "08:22",
+      "status": "waiting",
+      "last_run": "2026-12-22T08:22:00+09:00"
+    },
+    {
+      "id": "sweepstakes_collect",
+      "label": "懸賞収集",
+      "time": "08:25",
+      "status": "waiting",
+      "last_run": "2026-12-22T08:25:23+09:00"
+    },
+    {
+      "id": "noon_check",
+      "label": "昼の確認",
+      "time": "12:20",
+      "status": "waiting",
+      "last_run": "2026-12-19T12:31:41+09:00"
+    },
+    {
+      "id": "oyasumi_radio",
+      "label": "おやすみらじお",
+      "time": "19:00",
+      "status": "waiting",
+      "last_run": "2026-12-22T19:00:00+09:00"
+    },
+    {
+      "id": "sbi_watch",
+      "label": "SBIウォッチ",
+      "time": "19:22",
+      "status": "waiting",
+      "last_run": "2026-12-22T19:22:00+09:00"
+    }
   ]
 }
