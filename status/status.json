@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-24T09:22:32+09:00",
+  "updated_at": "2026-12-24T13:21:54+09:00",
   "badges": {
     "judgment_pending": 21,
     "judgment_notices": 16,
-    "sweepstakes_queue": 122,
-    "sweepstakes_entered": 173,
+    "sweepstakes_queue": 108,
+    "sweepstakes_entered": 187,
     "adoption_unread": 32
   },
   "tasks": [
