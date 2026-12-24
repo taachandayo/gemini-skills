@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-24T07:42:32+09:00",
+  "updated_at": "2026-12-24T09:22:32+09:00",
   "badges": {
     "judgment_pending": 21,
     "judgment_notices": 16,
-    "sweepstakes_queue": 117,
+    "sweepstakes_queue": 122,
     "sweepstakes_entered": 173,
     "adoption_unread": 32
   },
@@ -33,15 +33,15 @@
       "id": "poikatsu",
       "label": "ポイ活",
       "time": "07:52",
-      "status": "waiting",
-      "last_run": "2026-12-23T07:52:25+09:00"
+      "status": "done",
+      "last_run": "2026-12-24T07:52:25+09:00"
     },
     {
       "id": "price_watch",
       "label": "価格ウォッチ",
       "time": "08:22",
-      "status": "waiting",
-      "last_run": "2026-12-23T08:22:01+09:00"
+      "status": "done",
+      "last_run": "2026-12-24T08:22:01+09:00"
     },
     {
       "id": "sweepstakes_collect",
