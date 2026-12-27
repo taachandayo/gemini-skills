@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-26T13:20:42+09:00",
+  "updated_at": "2026-12-27T09:21:13+09:00",
   "badges": {
     "judgment_pending": 22,
-    "judgment_notices": 17,
-    "sweepstakes_queue": 120,
-    "sweepstakes_entered": 199,
-    "adoption_unread": 0
+    "judgment_notices": 16,
+    "sweepstakes_queue": 131,
+    "sweepstakes_entered": 213,
+    "adoption_unread": 2
   },
   "tasks": [
     {
@@ -20,28 +20,28 @@
       "label": "朝ブリーフィング",
       "time": "07:22",
       "status": "done",
-      "last_run": "2026-12-26T07:22:48+09:00"
+      "last_run": "2026-12-27T07:22:48+09:00"
     },
     {
       "id": "adoption_collect",
       "label": "採用窓口収集",
       "time": "07:00",
       "status": "done",
-      "last_run": "2026-12-26T06:58:23+09:00"
+      "last_run": "2026-12-27T06:58:40+09:00"
     },
     {
       "id": "poikatsu",
       "label": "ポイ活",
       "time": "07:52",
       "status": "done",
-      "last_run": "2026-12-26T07:52:25+09:00"
+      "last_run": "2026-12-27T07:52:06+09:00"
     },
     {
       "id": "price_watch",
       "label": "価格ウォッチ",
       "time": "08:22",
-      "status": "failed",
-      "last_run": "2026-12-26T08:22:01+09:00"
+      "status": "done",
+      "last_run": "2026-12-27T08:22:01+09:00"
     },
     {
       "id": "sweepstakes_collect",
@@ -69,7 +69,7 @@
       "label": "SBIウォッチ",
       "time": "19:22",
       "status": "waiting",
-      "last_run": "2026-12-25T19:22:48+09:00"
+      "last_run": "2026-12-26T19:22:48+09:00"
     }
   ]
 }
