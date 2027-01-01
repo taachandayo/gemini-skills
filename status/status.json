@@ -1,10 +1,10 @@
 {
-  "updated_at": "2027-01-01T07:41:32+09:00",
+  "updated_at": "2027-01-01T19:41:24+09:00",
   "badges": {
     "judgment_pending": 19,
     "judgment_notices": 18,
-    "sweepstakes_queue": 102,
-    "sweepstakes_entered": 283,
+    "sweepstakes_queue": 101,
+    "sweepstakes_entered": 285,
     "adoption_unread": 2
   },
   "tasks": [
@@ -13,7 +13,7 @@
       "label": "朝ラジオ",
       "time": "06:22",
       "status": "waiting",
-      "last_run": "2026-12-23T06:22:56+09:00"
+      "last_run": null
     },
     {
       "id": "morning_briefing",
@@ -33,15 +33,15 @@
       "id": "poikatsu",
       "label": "ポイ活",
       "time": "07:52",
-      "status": "waiting",
-      "last_run": "2026-12-31T07:52:25+09:00"
+      "status": "done",
+      "last_run": "2027-01-01T07:52:25+09:00"
     },
     {
       "id": "price_watch",
       "label": "価格ウォッチ",
       "time": "08:22",
-      "status": "waiting",
-      "last_run": "2026-12-31T08:22:01+09:00"
+      "status": "done",
+      "last_run": "2027-01-01T08:22:01+09:00"
     },
     {
       "id": "sweepstakes_collect",
@@ -68,8 +68,8 @@
       "id": "sbi_watch",
       "label": "SBIウォッチ",
       "time": "19:22",
-      "status": "waiting",
-      "last_run": "2026-12-31T19:22:48+09:00"
+      "status": "done",
+      "last_run": "2027-01-01T19:22:34+09:00"
     }
   ]
 }
